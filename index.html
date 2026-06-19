@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Es-soltani Aya | ENSA Safi Student </title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+ 
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">SGP</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO / HOME SECTION
+       First impression. Name + role + CTA buttons.
+       Social links point to your real profiles.
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Essoltani Aya<br /><em></em></h1>
+      <p class="hero-tagline">
+        ENSA Safi Student 
+  
+      </p>
+      <p class="hero-description">
+        First-year student at ENSA Safi and certified in Python. Actively exploring the fields of Web Development, Artificial Intelligence, and Robotics / IoT. 
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        
+       
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="ring"></div>
+  <img src="aya.jpeg" alt="Sanjana Gayathri" class="profile-img">
+</div>
+      <div class="status-badge">
+        <span class="status-dot"></span> Available for opportunities
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT SECTION
+       Your real story, college, internship, hobbies.
+       Two-column: text left, stat cards right.
+  ═══════════════════════════════════════════ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">01 / About Me</div>
+      <h2 class="section-title">Background &amp; Goals</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+           I’m a passionate engineering student currently pursuing my first year of the preparatory cycle at<strong> ENSA Safi</strong>.
+            After graduating with a<strong> Baccalaureate in Physics & Chemistry (with honors - Mention Très Bien)</strong>, 
+            I chose to dive into the world of engineering to build solid logical and scientific foundations. 
+          </p>
+          <p>
+           Currently, I am actively expanding my skills by training in<strong> Web Development, Artificial Intelligence (Deep Learning),
+             and Robotics / IoT</strong>. I also hold a certification in<strong> Python programming</strong>, which allows me to explore
+              programming logic and apply it to real-world technological challenges.
+          </p>
+          <p>
+          Outside of my studies, I enjoy exploring new tech trends, solving challenging problems, and continuously learning.
+           I believe that every new skill or certification is a step closer to creating innovative engineering solutions for the future.  
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-graduation-cap"></i>
+              <span>Preparatory Cycle (1st Year) — ENSA Safi</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Safi , Morocco</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-briefcase"></i>
+              <span>Certified in Python Programming</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-heart"></i>
+              <span>Coding · Web Design · Problem Solving · Music </span>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SKILLS SECTION
+       Your real skills and percentages.
+       data-skill = label, data-level = bar width %.
+       Bars animate when this section scrolls into view.
+  ═══════════════════════════════════════════ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">02 / Skills</div>
+      <h2 class="section-title">What I Work With</h2>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3>Core Skills</h3>
+          <div class="skill-bar" data-skill="HTML5" data-level="68"></div>
+          <div class="skill-bar" data-skill="CSS3" data-level="50"></div>
+          <div class="skill-bar" data-skill="Problem Solving" data-level="60"></div>
+          <div class="skill-bar" data-skill="GitHub" data-level="65"></div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Tools &amp; Practices</h3>
+          <div class="skill-bar" data-skill="C Programming " data-level="78"></div>
+          <div class="skill-bar" data-skill="Python Programming " data-level="71"></div>
+          <div class="skill-bar" data-skill="VS Code" data-level="70"></div>
+          <div class="skill-bar" data-skill="Data Analysis (Numpy)" data-level="78"></div>
+          <div class="skill-bar" data-skill="Data Visualization (Matplotlib)" data-level="75"></div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Currently Learning</h3>
+          <div class="learning-chips">
+            <span class="chip">Web Development</span>
+            <span class="chip">AI</span>
+            <span class="chip">IOT</span>
+            <span class="chip">Deep learning</span>
+            <span class="chip">Robotics</span>
+          
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">03 / Projects</div>
+      <h2 class="section-title">Things I've Built</h2>
+      <div class="projects-grid">
+
+       
+        <article class="project-card featured">
+          <div class="project-tag">Certification </div>
+          <h3 class="project-title">Python Programing </h3>
+          <p class="project-desc">
+           A comprehensive certification covering core Python concepts, 
+           data structures, and algorithms. Includes hands-on experience with fundamental data analysis and
+            visualization libraries to solve practical computational problems.
+          </p>
+          <div class="project-stack">
+            <span>Python</span><span>Numpy</span><span>Matplotlib</span>
+          </div>
+          <div class="project-links">
+            <a href="https://i.ibb.co/4g8zxJ4k/IMG-6858.jpg" target="_blank" class="project-link">View Certificate
+            </a>
+          </div>
+        </article>
+
+       
+        
+
+        <!-- PROJECT 3: Coming Soon -->
+        <article class="project-card coming-soon">
+          <div class="project-tag">Coming Soon</div>
+          <h3 class="project-title">Web, AI & Robotics </h3>
+          <p class="project-desc">
+          Currently undergoing an intensive training program focused on building web applications, 
+          creating intelligent AI chatbots, developing image detection models, and designing smart 
+          automation/IoT systems.
+          </p>
+          <div class="project-stack">
+            <span>Web Dev</span><span>AI</span><span>Robotics</span>
+          </div>
+          
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">04 / Contact</div>
+      <h2 class="section-title">Let's Connect</h2>
+     
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="a.essoltani7010@uca.ac.ma">
+                a.essoltani7010@uca.ac.ma
+              </a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/aya-essoltani-a456a53b3" target="_blank">
+                linkedin.com/in/aya-essoltani-a456a53b3
+              </a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <a href="https://github.com/aya614" target="_blank">
+                github.com/aya614
+              </a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <p class="contact-label">Location</p>
+              <span>Safi, Morocco</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Ravi Kumar" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
